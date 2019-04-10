@@ -1,6 +1,13 @@
+
+## 類似コンペ
+
 ### 前回のfreesound tagging
 https://www.kaggle.com/c/freesound-audio-tagging
 
+### Tensorflow Speech Recognition Challenge
+https://www.kaggle.com/c/tensorflow-speech-recognition-challenge
+
+## 各種情報
 ### 1st solution of previous freesound competition
 https://storage.googleapis.com/kaggle-forum-message-attachments/365414/9991/Jeong_COCAI_task2.pdf
 
