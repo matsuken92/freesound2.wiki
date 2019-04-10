@@ -1,16 +1,19 @@
 
 ```
 kaggle competitions download -c freesound-audio-tagging-2019
-
+unzip train_curated.zip -d train_curated
+unzip train_noisy.zip -d train_noisy
+unzip test.zip -d test
 
 
 ```
 
 ### Structure
 ```
-input/train_noisy.csv
 input/train_curated.csv
+input/train_noisy.csv
 input/sample_submission.csv
+
 input/train_curated/  ... 4970 files
   ['../input/train_curated/9ccc7f41.wav',
    '../input/train_curated/cce570d7.wav',
